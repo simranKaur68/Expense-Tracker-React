@@ -1,0 +1,117 @@
+:root{
+    --navy: #2F4054;
+    --teal: #5F8392;
+    --sky-blue: #C8D9E3;
+    --beige: #EEE9E4;
+    --white: #F7F8F8;
+}
+
+body{
+    background-color: var(--white);
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.expense-container{
+    background-color: var(--beige);
+    width: 450px;
+    border: 2px solid  var(--navy);
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin: 30px auto;
+    padding: 10px;
+}
+
+.expense-heading{
+    font-size: 2rem;
+    color: var(--navy);
+}
+
+.input-area{
+    width: 95%;
+    display: flex;
+    gap: 10px;
+}
+
+.title-input{
+    flex: 1;
+    border-radius: 6px;
+    outline: none;
+    border: 1px solid var(--teal);
+    font-size: 1rem;
+    padding-left: 10px;
+    color:hsl(198, 21%, 30%);
+}
+
+.amount-input{
+    width: 95px;
+    border-radius: 6px;
+    outline: none;
+    border: 1px solid var(--teal);
+    font-size: 1rem;
+    padding-left: 10px;
+    color:hsl(198, 21%, 30%);
+}
+
+.input-area button{
+    background-color: var(--navy);
+    color: var(--white);
+    border: none;
+    padding: 10px 15px;
+    width: 60px;
+    border-radius: 6px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color .5s ease;
+}
+
+.input-area button:hover{
+    background-color: hsl(212, 28%, 35%);
+}
+
+.expense-list{
+    width: 90%;
+    padding: 10px;
+    margin-top: 15px;
+}
+
+.expense-list li{
+    display: flex;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.title-expense{
+    flex: 1;
+    color: var(--navy);
+    padding-top: 4px;
+}
+
+.amount-expense{
+    width: 100px;
+    color: var(--navy);
+    padding-top: 4px;
+}
+
+.cross-btn{
+    background-color: var(--teal);
+    padding: 2px 7px;
+    border-radius: 50%;
+    font-size: .8rem;
+    color:var(--white);
+    cursor: pointer;
+    transition: background-color .5s ease;
+}
+
+.cross-btn:hover{
+    background-color: hsl(198, 21%, 30%);
+}
+
+.total-expense{
+    color: var(--teal);
+    font-weight: bold;
+    font-size: 1.1rem;
+    
+}
